@@ -1,0 +1,5 @@
+Welcome to the o2 wiki!
+
+o2 repository contains:
+- o2 system :: Operation "Operation" 2D shooter, inspired by old-scool 3D shooters like I.G.I. and Splinter Cell.
+- engine system :: Game engine that powers o2.
